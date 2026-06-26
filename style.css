@@ -1,0 +1,8 @@
+
+body{font-family:tahoma;background:#111;color:#fff;text-align:center;padding:30px}
+.login,section,.cards div{background:#222;border-radius:20px;padding:25px;margin:20px auto;max-width:500px}
+.logo{width:180px;border-radius:50%}
+input,button{padding:14px;margin:10px;border-radius:10px;border:0;width:80%}
+button{background:#d4a23a;color:#000;font-size:18px}
+.cards{display:flex;gap:15px;justify-content:center;flex-wrap:wrap}
+.cards div{min-width:160px;color:#d4a23a}
